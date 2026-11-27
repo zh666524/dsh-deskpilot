@@ -12,6 +12,14 @@
     "computer-use"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zh666524/dsh-deskpilot.git"
+  },
+  "homepage": "https://github.com/zh666524/dsh-deskpilot#readme",
+  "bugs": {
+    "url": "https://github.com/zh666524/dsh-deskpilot/issues"
+  },
   "engines": {
     "node": ">=20",
     "dsh": ">=0.2.1-rc.1 <0.3.0-0"
