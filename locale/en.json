@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeskPilot",
+    "description": "Screenshots, UI-tree reading, clicks and keyboard input on the Windows desktop, so the agent can work a window it cannot copy from."
+  }
+}

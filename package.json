@@ -1,0 +1,39 @@
+{
+  "name": "dsh-deskpilot",
+  "version": "1.0.2",
+  "type": "module",
+  "description": "DeskPilot: screenshot, UI-tree reading, clicking and Unicode typing for Windows desktops, so an agent can work a window it cannot copy from.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop",
+    "ui-automation",
+    "windows",
+    "computer-use"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "bin/desktop.ps1",
+    "bin/native.cs",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

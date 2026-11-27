@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DeskPilot Index",
+    "zh": "DeskPilot 索引"
+  },
+  "description": {
+    "en": "A private index for DeskPilot builds.",
+    "zh": "DeskPilot 的私有索引，供朋友直接添加为索引源。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": { "en": "Tools", "zh": "工具" }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-deskpilot",
+      "title": {
+        "en": "DeskPilot",
+        "zh": "DeskPilot 桌面操控"
+      },
+      "author": "your-name",
+      "repository": {
+        "url": "https://github.com/your-name/dsh-deskpilot"
+      },
+      "homepage": "https://github.com/your-name/dsh-deskpilot#readme",
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "windows",
+          "desktop",
+          "ui-automation",
+          "computer-use",
+          "screenshot"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1795881840,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+          }
+        }
+      ],
+      "description": {
+        "en": "Screenshot, read the UI tree, click controls and type Unicode text on a Windows desktop, including pages that block copy and paste. Runs as a warm helper process; screenshots are pruned automatically.",
+        "zh": "在 Windows 桌面上截图、读取界面元素树、点击控件并输入中文，专治禁止复制的页面。常驻辅助进程降低延迟，截图自动清理。"
+      }
+    }
+  ]
+}
