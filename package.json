@@ -1,6 +1,6 @@
 {
   "name": "dsh-deskpilot",
-  "version": "1.0.3",
+  "version": "1.0.2",
   "type": "module",
   "description": "DeskPilot: screenshot, UI-tree reading, clicking and Unicode typing for Windows desktops, so an agent can work a window it cannot copy from.",
   "keywords": [
